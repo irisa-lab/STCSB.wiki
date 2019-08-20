@@ -1,1 +1,1 @@
-Welcome to the CSB wiki!
+Welcome to the Wiki, a place for comprehensive documentation on the CSB API and features. If you find information out of date, feel free to ask for updating information.
