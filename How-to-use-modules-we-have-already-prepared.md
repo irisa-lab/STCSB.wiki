@@ -34,11 +34,11 @@ $ exeGUI
 $ exeGUI.bat
 ```
 
-## PDBMLViewer
+## PDB/PDBMLViewer
 
 ```bash
 # Linux/Unix/Mac OS X
-$ exeBioPolymerViewer  1rvb.xml
+$ exeBioPolymerViewer  sample/1rvb/1rvb.xml
 # Windows
-$ exeBioPolymerViewer.bat  1rvb.xml
+$ exeBioPolymerViewer.bat  sample\1rvb\1rvb.xml
 ```
