@@ -1,2 +1,4 @@
 - Home
-- [User`s guide](User's-duide)
+- [User`s guide](User's-guide)
+  - [Setting Environment variable](Setting-Environment-variable)
+  - [How to use modules we already have](How-to-use-modules-we-already-have)
