@@ -17,10 +17,10 @@ directory1 files
 # cd
 user@domain dir> cd directory1
 #
-user@domain dir> ls
+user@domain directory1> ls
 pdb1rvb.pdb
 # validate pdb file
-user@domain dir> validatePDB pdb1rvb.pdb
+user@domain directory1> validatePDB pdb1rvb.pdb
 ```
 
 ## GUI
