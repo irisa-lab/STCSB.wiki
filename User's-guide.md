@@ -1,6 +1,3 @@
-
-# User's guide
-
 ## Setup
 
 ### Install Java
