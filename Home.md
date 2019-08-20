@@ -2,6 +2,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the CSB API and 
 
 # Table of contents
 - Home(This page)
+- [Testing environments](Testing-environments)
 - User`s guide
   - [Setup Java](Setup-Java)
   - [Setting Environment variable](Setting-Environment-variable)
