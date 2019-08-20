@@ -1,4 +1,5 @@
 - [Home](https://github.com/irisa-lab/CSB/wiki)
+- [Testing environments](Testing-environments)
 - User`s guide
   - [Setup Java](Setup-Java)
   - [Setting Environment variable](Setting-Environment-variable)
