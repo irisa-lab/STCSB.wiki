@@ -56,10 +56,10 @@ mainClass in assembly := Some("test.MyApp")
 
 val assemblyJar:String = os match{
 //val assemblyJar:String = sys.env.get("ST_TARGET")  match{
-  case "Linux"  =>   s"csb-test-assembly-linux${arch}.jar"
-  case "Windows" =>  s"csb-test-assembly-windows${arch}.jar"
-  case "Mac" =>      "csb-test-assembly-macosx.jar"
-  case _  =>         s"csb-test-assembly-linux${arch}.jar"
+  case "Linux"  =>   s"$name-assembly-linux${arch}.jar"
+  case "Windows" =>  s"$name-assembly-windows${arch}.jar"
+  case "Mac" =>      "$name-assembly-macosx.jar"
+  case _  =>         s"$name-assembly-linux${arch}.jar"
 }
 
 assemblyOutputPath in assembly := rootDir.value / ".." / "jar" / assemblyJar
