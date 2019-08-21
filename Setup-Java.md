@@ -17,7 +17,7 @@ java version "1.8.0_XXX"
 # java10
 java version "1.10.0_XXX"
 # java12
-java version "1.12.0_XXX"
+java version "12.0.1_XXX"
 ````
 
 
