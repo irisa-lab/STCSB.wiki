@@ -2,6 +2,8 @@
 
 We recommend [SBT](https://www.scala-sbt.org/), especially version 1.2.3 since we have developed CSB by SBT 1.2.3.
 
+If you use SBT, You do not have to install Scala by yourself. SBT will handle it.
+
 Please refer [SBT official documents](https://www.scala-sbt.org/1.x/docs/Setup.html) to know how to install SBT.
 
 ## Setting up project
@@ -43,7 +45,7 @@ addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.7")
 ```sbt
 name := "csb-test"
 organization := "test"
-scalaVersion := "2.12.6"
+scalaVersion := "2.12.6" //Specifiy which version of Scala used in the project. We recommend 2.12.6
 
 //Root directory
 lazy val rootDir = baseDirectory in ThisProject
