@@ -8,7 +8,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the CSB API and 
   - [Setting Environment variable](Setting-Environment-variable)
   - [How to use modules we have already prepared](How-to-use-modules-we-have-already-prepared)
 - Developer`s guide
-  - Overview
-  - Setup development environment
+  - [Overview](Overview)
+  - [Setup development environment](Setup-development-environment)
   - Example
-    - Read PDB file
+    - [Read PDB file](Read-PDB-file)
