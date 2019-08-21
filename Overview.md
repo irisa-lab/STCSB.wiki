@@ -1,4 +1,4 @@
-Like [libgdx](https://github.com/libgdx), CSB provides several interfaces.
+Like [libgdx](https://github.com/libgdx/libgdx), CSB provides several interfaces.
 
 CSB consists of followings:
 - Standard Widget Toolkit(SWT): widget toolkit which can use native widgets on each platform
