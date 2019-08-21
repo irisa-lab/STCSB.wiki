@@ -2,10 +2,22 @@
 
 We recommend [SBT](https://www.scala-sbt.org/), especially version 1.2.3 since we have developed CSB by SBT 1.2.3.
 
-## 
+Please refer [SBT official documents](https://www.scala-sbt.org/1.x/docs/Setup.html) to know how to install SBT.
 
-### directory structure
+## Setting up project
 
+We explain how to set-up project for SBT using CSB.
+
+
+### Clone the repository
+
+Firstly, please clone the repository
+
+```bash
+git clone https://github.com/irisa-lab/CSB.git
+```
+
+You can see directocy structure of CSB is as follows:
 ```
 CSB
 ├── bin
@@ -14,6 +26,10 @@ CSB
 ├── README.md
 └── sample
 ```
+
+### Add files
+
+Secondly, please add files for SBT project.
 
 Please add 
 - directories `src/main/scala` and `project` 
@@ -29,23 +45,22 @@ name := "csb-test"
 organization := "test"
 scalaVersion := "2.12.6"
 
-
-libraryDependencies ++= Seq(
- "org.scala-lang.modules" % "scala-xml_2.12"  % "1.0.6",
- "org.scala-lang.modules" % "scala-parser-combinators_2.12"  % "1.0.7",
-)
+//Root directory
+lazy val rootDir = baseDirectory in ThisProject
 
 
 val os = sys.env.get("ST_TARGET").getOrElse("Linux")
 val arch = sys.env.get("ST_ARCH").getOrElse("64")
 
-val swtJar:String = os match{
-  //val swtJar:String = sys.env.get("ST_TARGET") match{
+val csbJar:String = os match{
   case "Linux"  =>    s"csb-assembly-linux${arch}.jar"
   case "Windows" =>   s"csb-assembly-win${arch}.jar"
   case "Mac" =>   "csb-assembly-macosx-cocoa-64.jar"
   case _  =>          s"csb-assembly-linux${arch}.jar"
 }
+
+unmanagedJars in (Compile)  += Attributed.blank(file( rootDir.value + csbJar ))
+
 
 //-----------------------------------------
 // assembly
@@ -55,7 +70,6 @@ val swtJar:String = os match{
 mainClass in assembly := Some("test.MyApp")
 
 val assemblyJar:String = os match{
-//val assemblyJar:String = sys.env.get("ST_TARGET")  match{
   case "Linux"  =>   s"$name-assembly-linux${arch}.jar"
   case "Windows" =>  s"$name-assembly-windows${arch}.jar"
   case "Mac" =>      "$name-assembly-macosx.jar"
