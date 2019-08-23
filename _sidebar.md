@@ -5,8 +5,8 @@
   - [Setup Java](Setup-Java)
   - [Setting Environment variable](Setting-Environment-variable)
   - How to use modules we have already prepared
-    - [Simple usage](How-to-use-modules-we-have-already-prepared)
-    - [Use-case: generating volume file(.plt) from 3D-RISM output file](Use-case:-generating-volume-file-from-3D-RISM-output-file)
+    - [Simple usage](Use-case%3AHow-to-use-modules-we-have-already-prepared)
+    - [Use-case: generating volume file(.plt) from 3D-RISM output file](Use-case%3Agenerating-volume-file-from-3D-RISM-output-file)
     - [Use-case: Amber-trajectory analysis](Use-case:-Amber-trajectory-analysis)
 - Developer`s guide
   - [Overview](Overview)
