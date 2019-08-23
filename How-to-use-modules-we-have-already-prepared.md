@@ -23,6 +23,18 @@ pdb1rvb.pdb
 user@domain directory1> validatePDB pdb1rvb.pdb
 ```
 
+### guv -> plt file conversion for visualization of solvent distribution function calculated by 3D-RISM
+
+```bash
+user@domain CSB> cd sample/guv
+user@domain guv> ls
+alanineDipeptide_T.pdb alanineDipeptide.guv
+user@domain guv> guvplt alanineDipeptide.guv
+
+```
+
+
+
 ## GUI
 
 ### startup GUI
@@ -42,6 +54,17 @@ $ exeBioPolymerViewer  sample/1rvb/1rvb.xml
 # Windows
 $ exeBioPolymerViewer.bat  sample\1rvb\1rvb.xml
 ```
+
+
+## analysis of trajectory calculated by sander in AmberTools
+
+```bash
+$ cd sample/mdcrd
+$ ls
+trajectoryAnalysis.input alanineDipeptide.mdcrd
+$ exeTrajectoryAnalyzer trajectoryAnalysis.input
+```
+
 
 
 ## For trouble shooting
