@@ -4,7 +4,10 @@
 - User`s guide
   - [Setup Java](Setup-Java)
   - [Setting Environment variable](Setting-Environment-variable)
-  - [How to use modules we have already prepared](How-to-use-modules-we-have-already-prepared)
+  - How to use modules we have already prepared
+    - [Simple usage](How-to-use-modules-we-have-already-prepared)
+    - Use-case: generating volume file(.plt) from 3D-RISM output file
+    - Use-case: Amber-trajectory analysis
 - Developer`s guide
   - [Overview](Overview)
   - [Setup development environment](Setup-development-environment)
