@@ -57,7 +57,7 @@ val arch = sys.env.get("ST_ARCH").getOrElse("64")
 val csbJar:String = os match{
   case "Linux"  =>    s"csb-assembly-linux${arch}.jar"
   case "Windows" =>   s"csb-assembly-win${arch}.jar"
-  case "Mac" =>   "csb-assembly-macosx-cocoa-64.jar"
+  case "MacOSX" =>   "csb-assembly-macosx-cocoa-64.jar"
   case _  =>          s"csb-assembly-linux${arch}.jar"
 }
 
@@ -74,7 +74,7 @@ mainClass in assembly := Some("test.MyApp")
 val assemblyJar:String = os match{
   case "Linux"  =>   s"$name-assembly-linux${arch}.jar"
   case "Windows" =>  s"$name-assembly-windows${arch}.jar"
-  case "Mac" =>      "$name-assembly-macosx.jar"
+  case "MacOSX" =>      "$name-assembly-macosx.jar"
   case _  =>         s"$name-assembly-linux${arch}.jar"
 }
 
