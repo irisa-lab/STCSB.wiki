@@ -3,7 +3,7 @@ Here, we will show you simple example to read PDB file.
 - [Project settings](#Project-settings)
 - [Add Scala source code](#Add-Scala-source-code)
 - [Compile](#Compile)
-- [Execute compiled program](Execute-compiled-program)
+- [Execute compiled program](#Execute-compiled-program)
 
 ## Project settings
 
