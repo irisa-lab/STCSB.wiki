@@ -2,6 +2,7 @@
 - [CUI](#CUI)
 - [GUI](#GUI)
 - [PDB/PDBMLViewer](#PDBMLViewer)
+- [For trouble shooting](#For-trouble-shooting)
 
 ## CUI
 
