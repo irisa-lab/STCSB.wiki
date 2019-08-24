@@ -1,7 +1,7 @@
 
 - [CUI](#CUI)
 - [GUI](#GUI)
-- [PDB/PDBMLViewer](#PDB/PDBMLViewer)
+- [PDB/PDBMLViewer](#PDB/PDBML Viewer)
 
 ## CUI
 
@@ -49,7 +49,7 @@ Then, you can see GUI like followings:
 
 
 
-## PDB/PDBMLViewer
+## PDB/PDBML Viewer
 
 ```bash
 # Linux/Unix/Mac OS X
