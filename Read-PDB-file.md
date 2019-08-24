@@ -1,5 +1,10 @@
 Here, we will show you simple example to read PDB file.
 
+- [Project settings](#Project-settings)
+- [Add Scala source code](#Add-Scala-source-code)
+- [Compile](#Compile)
+- [Execute compiled program](Execute-compiled-program)
+
 ## Project settings
 
 We assumes you have followed the guide in [Setup development environment](Setup-development-environment) for SBT settings.
@@ -8,7 +13,7 @@ We assumes you have followed the guide in [Setup development environment](Setup-
 
 You can get atom coordinates from PDB file by simple code via classes we have already prepared.
 
-Please Copy following contents to `src/main/scala/test/MyApp.scala`
+Please copy following contents to `src/main/scala/test/MyApp.scala`
 
 ```scala
 package test
