@@ -1,6 +1,6 @@
 ## Build tool
 
-We recommend [SBT](https://www.scala-sbt.org/), especially version 1.2.3 since we have developed CSB by SBT 1.2.3.
+We recommend [Simple build tool (SBT)](https://www.scala-sbt.org/), open-source build tool for Java/Scala which similar to Java's Maven and Ant, especially version 1.2.3 since we have developed CSB by SBT 1.2.3.
 
 If you use SBT, You do not have to install Scala by yourself. SBT will handle it.
 
