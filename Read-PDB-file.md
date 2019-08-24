@@ -44,7 +44,7 @@ object MyApp {
 1. Move to root directory of CSB
 2. Set environmental variable `ST_TARGET` and `ST_ARCH`
 ```bash
-# ST_TARGET = Windows/Linux/Mac
+# ST_TARGET = Windows/Linux/MacOSX
 # ST_ARCH = 32/64
 
 # bash
