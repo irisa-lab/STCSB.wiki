@@ -1,7 +1,7 @@
 
 - [CUI](#CUI)
 - [GUI](#GUI)
-- [PDB/PDBMLViewer](#PDB%2FPDBMLViewer)
+- [PDB/PDBMLViewer](#PDB/PDBMLViewer)
 
 ## CUI
 
