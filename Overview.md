@@ -1,4 +1,4 @@
-Like [libgdx](https://github.com/libgdx/libgdx), CSB provides several interfaces.
+Like [libgdx](https://github.com/libgdx/libgdx)(commonly used framework for Android apps), CBS (framework for standalone applications for computational science on biomolecules on Linux/MS-Windows/Mac OS X) provides several interfaces.
 
 CSB consists of followings:
 - [Standard Widget Toolkit(SWT)](https://www.eclipse.org/swt/): widget toolkit which can use native widgets on each platform
