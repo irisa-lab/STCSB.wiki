@@ -33,5 +33,5 @@ $ exeTrajectoryAnalyzer trajectoryAnalysis.input
 $ ls
 5residues.mdcrd 5residues.mdcrd.zip  5residues.prmtop  5residues.rst
 traj-analysis-test.angle  traj-analysis-test.distance  traj-analysis-test.torsion
-rajectoryAnalysis.input
+trajectoryAnalysis.input
 ```
