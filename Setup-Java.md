@@ -1,4 +1,4 @@
-CSB needs Java8 or later. Please install Java before using CSB.
+CSB needs Java8 or higher. Please install Java before using CSB.
 
 ### Check Java version
 
