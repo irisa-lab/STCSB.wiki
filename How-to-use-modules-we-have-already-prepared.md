@@ -57,6 +57,11 @@ Then, you can see GUI like followings:
 $ exeBioPolymerViewer  sample/1rvb/1rvb.xml
 # Windows
 $ exeBioPolymerViewer.bat  sample\1rvb\1rvb.xml
+
+# also PDB file is supported
+$ exeBioPolymerViewer  sample/1rvb/pdb1rvb.pdb
+# Windows
+$ exeBioPolymerViewer.bat  sample\1rvb\pdb1rvb.pdb
 ```
 
 
