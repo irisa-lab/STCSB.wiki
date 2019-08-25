@@ -28,6 +28,9 @@ $ exeCUI.bat
 
 ### Execute `guvplt` sub-command
 
+Please execute `guvplt` sub-command to get plt file.
+You can use command/argument completion.
+
 ```bash
 user@domain 3drism> guvplt alanineDipeptide_water.guv
 ```
