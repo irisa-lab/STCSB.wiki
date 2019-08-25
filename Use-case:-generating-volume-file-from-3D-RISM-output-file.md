@@ -45,3 +45,5 @@ You can remove `alanineDipeptide_water-*.txt`, transient-files.
 In the case of this sample input file,
 - alanineDipeptide_water-0.plt: distribution function of oxygen of water.
 - alanineDipeptide_water-1.plt: distribution function of hydrogen of water.
+
+You can open these plt files by molecular graphics systems such as VMD, UCSF Chimera, and PyMol.
