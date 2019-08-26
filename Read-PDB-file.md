@@ -18,8 +18,8 @@ Please copy following contents to `src/main/scala/test/MyApp.scala`
 ```scala
 package test
 
-import jp.ac.kyutech.bio.irisalab.csb.pdb.storage.AtomInfo
-import jp.ac.kyutech.bio.irisalab.csb.pdb.reader.PDBReader
+import irisalab.tinker.visual.storage.AtomInfo
+import irisalab.tinker.visual.reader.PDBReader
 
 object MyApp {
   def main( args:Array[String]){
