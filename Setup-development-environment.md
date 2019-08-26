@@ -43,6 +43,8 @@ addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.7")
 ```
 - project setting file for SBT as `build.sbt`
 ```sbt
+import sbtassembly.AssemblyPlugin.autoImport._
+
 name := "csb-test"
 organization := "test"
 scalaVersion := "2.12.6" //Specifiy which version of Scala used in the project. We recommend 2.12.6
