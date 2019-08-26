@@ -1,6 +1,7 @@
 # Table of contents
 - [Home](https://github.com/irisa-lab/CSB/wiki)
 - [Testing environments](Testing-environments)
+- [API](API)
 - User`s guide
   - [Setup Java](Setup-Java)
   - [Setting Environment variable](Setting-Environment-variable)
