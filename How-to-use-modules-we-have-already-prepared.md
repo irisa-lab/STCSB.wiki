@@ -43,10 +43,7 @@ $ exeGUI.bat
 
 Then, you can see GUI like followings:
 
-- Mac OS X
-![GUI for Mac OS X](https://github.com/irisa-lab/CSB/blob/images/csb-gui-macosx-trimmed.png)
-- Windows
-![GUI for Mac OS X](https://github.com/irisa-lab/CSB/blob/images/csb-gui-windows.jpg)
+![GUI for Mac OS X](https://github.com/irisa-lab/CSB/blob/images/csb-gui-windows-menu.jpg)
 
 
 
