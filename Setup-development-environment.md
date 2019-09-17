@@ -21,7 +21,7 @@ git clone https://github.com/irisa-lab/STCSB.git
 
 You can see directocy structure of STCSB is as follows:
 ```
-CSB
+STCSB
 ├── bin
 ├── conf
 ├── jar
@@ -45,7 +45,7 @@ addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.7")
 ```sbt
 import sbtassembly.AssemblyPlugin.autoImport._
 
-name := "csb-test"
+name := "stcsb-test"
 organization := "test"
 scalaVersion := "2.12.6" //Specifiy which version of Scala used in the project. We recommend 2.12.6
 
@@ -57,10 +57,10 @@ val os = sys.env.get("ST_TARGET").getOrElse("Linux")
 val arch = sys.env.get("ST_ARCH").getOrElse("64")
 
 val STCSBJar:String = os match{
-  case "Linux"  =>    s"csb-assembly-linux${arch}.jar"
-  case "Windows" =>   s"csb-assembly-win${arch}.jar"
-  case "MacOSX" =>   "csb-assembly-macosx-cocoa-64.jar"
-  case _  =>          s"csb-assembly-linux${arch}.jar"
+  case "Linux"  =>    s"stcsb-assembly-linux${arch}.jar"
+  case "Windows" =>   s"stcsb-assembly-win${arch}.jar"
+  case "MacOSX" =>   "stcsb-assembly-macosx-cocoa-64.jar"
+  case _  =>          s"stcsb-assembly-linux${arch}.jar"
 }
 
 unmanagedJars in (Compile)  += Attributed.blank(file( rootDir.value + STCSBJar ))
@@ -86,7 +86,7 @@ assemblyOutputPath in assembly := rootDir.value / ".." / "jar" / assemblyJar
 
 So, finally, directory structures are like following:
 ```
-CSB
+STCSB
 ├── bin
 ├── build.sbt
 ├── conf
