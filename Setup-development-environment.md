@@ -1,6 +1,6 @@
 ## Build tool
 
-We recommend [Simple build tool (SBT)](https://www.scala-sbt.org/), open-source build tool for Java/Scala which similar to Java's Maven and Ant, especially version 1.2.3 since we have developed CSB by SBT 1.2.3.
+We recommend [Simple build tool (SBT)](https://www.scala-sbt.org/), open-source build tool for Java/Scala which similar to Java's Maven and Ant, especially version 1.2.3 since we have developed STCSB by SBT 1.2.3.
 
 If you use SBT, You do not have to install Scala by yourself. SBT will handle it.
 
@@ -8,7 +8,7 @@ Please refer [SBT official documents](https://www.scala-sbt.org/1.x/docs/Setup.h
 
 ## Setting up project
 
-We explain how to set-up project for SBT using CSB.
+We explain how to set-up project for SBT using STCSB.
 
 
 ### Clone the repository
@@ -16,10 +16,10 @@ We explain how to set-up project for SBT using CSB.
 Firstly, please clone the repository
 
 ```bash
-git clone https://github.com/irisa-lab/CSB.git
+git clone https://github.com/irisa-lab/STCSB.git
 ```
 
-You can see directocy structure of CSB is as follows:
+You can see directocy structure of STCSB is as follows:
 ```
 CSB
 ├── bin
@@ -56,14 +56,14 @@ lazy val rootDir = baseDirectory in ThisProject
 val os = sys.env.get("ST_TARGET").getOrElse("Linux")
 val arch = sys.env.get("ST_ARCH").getOrElse("64")
 
-val csbJar:String = os match{
+val STCSBJar:String = os match{
   case "Linux"  =>    s"csb-assembly-linux${arch}.jar"
   case "Windows" =>   s"csb-assembly-win${arch}.jar"
   case "MacOSX" =>   "csb-assembly-macosx-cocoa-64.jar"
   case _  =>          s"csb-assembly-linux${arch}.jar"
 }
 
-unmanagedJars in (Compile)  += Attributed.blank(file( rootDir.value + csbJar ))
+unmanagedJars in (Compile)  += Attributed.blank(file( rootDir.value + STCSBJar ))
 
 
 //-----------------------------------------
@@ -92,7 +92,7 @@ CSB
 ├── conf
 ├── jar
 ├── project
-│   └── plugins.sbt
+│   └── plugins.sbt
 ├── README.md
 ├── sample
 └── src
