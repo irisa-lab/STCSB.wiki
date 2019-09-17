@@ -1,4 +1,4 @@
-Welcome to the Wiki, a place for comprehensive documentation on the CSB API and features. If you find information out of date, feel free to ask for updating information.
+Welcome to the Wiki, a place for comprehensive documentation on the STCSB API and features. If you find information out of date, feel free to ask for updating information.
 
 # Table of contents
 - Home(This page)
