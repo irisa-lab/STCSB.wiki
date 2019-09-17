@@ -46,7 +46,7 @@ object MyApp {
 
 ## Compile
 
-1. Move to root directory of CSB
+1. Move to root directory of STCSB
 2. Set environmental variable `ST_TARGET` and `ST_ARCH`
 ```bash
 # ST_TARGET = Windows/Linux/MacOSX
@@ -65,16 +65,16 @@ set ST_ARCH=64
 ``` 
 3. execute `sbt assembly`
 
-Finally, you will get `csb-test-assembly-win64.jar` if you sepcified ` ST_TARGET=Windows` and `ST_ARCH=64` in `CSB/jar`
+Finally, you will get `stcsb-test-assembly-win64.jar` if you sepcified ` ST_TARGET=Windows` and `ST_ARCH=64` in `STCSB/jar`
 
 ## Execute compiled program
 
 ```bash
 # 1. Use java command
 # Windows 64bit
-java -cp jar\csb-test-assembly-win64.jar test.MyApp sample\1rvb\pdb1rvb.pdb
+java -cp jar\stcsb-test-assembly-win64.jar test.MyApp sample\1rvb\pdb1rvb.pdb
 # Linux 64bit
-java -cp jar/csb-test-assembly-linux64.jar test.MyApp sample/1rvb/pdb1rvb.pdb
+java -cp jar/stcsb-test-assembly-linux64.jar test.MyApp sample/1rvb/pdb1rvb.pdb
 ```
 
 Then, you will get atom coordinates information on standard-output.
